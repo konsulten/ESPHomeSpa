@@ -1,5 +1,4 @@
 #include "balboa_spa.h"
-#include "esphome/core/ring_buffer.h"
 
 namespace esphome
 {
